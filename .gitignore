@@ -1,0 +1,10 @@
+.env
+backend/model/*.pth
+frontend/node_modules/
+model/dataset/plantvillage/plantvillage dataset/
+.kombai/
+dist/
+.DS_Store
+.vscode/
+.env.*
+backend/__pycache__/

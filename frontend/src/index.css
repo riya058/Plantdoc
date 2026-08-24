@@ -1,0 +1,179 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, E8F5E9_1 0%, F1F8E9_1 100%);
+  color: 2D3748_1;
+  min-height: 100vh;
+}
+/* ── App Layout ───────────────────────── */
+.app {
+  max-width: 750px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem 4rem;
+}
+/* ── Header ───────────────────────────── */
+header {
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+header h1 {
+  font-size: 2.8rem;
+  /*color: 2D6A4F_1;*/
+  color:red;
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+header p {
+  color: 6B7280_1;
+  margin-top: 0.5rem;
+  font-size: 1.05rem;
+}
+/* ── Upload Box ───────────────────────── */
+.upload-box {
+  border: 2.5px dashed 74C69D_1;
+  border-radius: 16px;
+  padding: 3rem 2rem;
+  text-align: center;
+  cursor: pointer;
+  background: white;
+  transition: all 0.25s ease;
+  margin-bottom: 1.5rem;
+}
+.upload-box:hover,
+.upload-box.dragging {
+  background: F0FFF4_1;
+  border-color: 2D6A4F_1;
+  transform: scale(1.01);
+}
+.upload-icon  { font-size: 3.5rem; display: block; margin-bottom: 1rem; }
+.upload-title { font-size: 1.1rem; color: 374151_1; font-weight: 600; }
+.upload-sub   { color: 6B7280_1; margin-top: 0.4rem; }
+.upload-link  { color: 2D6A4F_1; font-weight: 700; text-decoration: underline; }
+.upload-hint  { font-size: 0.8rem; color: 9CA3AF_1; margin-top: 0.75rem; }
+/* ── Preview Image ────────────────────── */
+.preview-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 1.5rem;
+}
+.preview-img {
+  width: 100%;
+  max-height: 320px;
+  object-fit: contain;
+  border-radius: 14px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+/* ── Loader ───────────────────────────── */
+.loader-container {
+  text-align: center;
+  padding: 2.5rem;
+}
+.spinner {
+  width: 52px;
+  height: 52px;
+  border: 5px solid D1FAE5_1;
+  border-top-color: 2D6A4F_1;
+  border-radius: 50%;
+  animation: spin 0.85s linear infinite;
+  margin: 0 auto 1rem;
+}
+@keyframes spin { to { transform: rotate(360deg); } }
+.loader-sub { font-size: 0.85rem; color: 9CA3AF_1; margin-top: 0.3rem; }
+/* ── Error Box ────────────────────────── */
+.error-box {
+  background: FFF5F5_1;
+  border: 1.5px solid FC8181_1;
+  border-radius: 12px;
+  padding: 1.25rem 1.5rem;
+  color: C53030_1;
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+/* ── Result Card ──────────────────────── */
+.result-card {
+  background: white;
+  border-radius: 16px;
+  border: 2px solid 74C69D_1;
+  padding: 2rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.07);
+}
+.severity-badge {
+  display: inline-block;
+  color: white;
+  font-weight: 700;
+  font-size: 0.9rem;
+  padding: 0.4rem 1rem;
+  border-radius: 999px;
+  margin-bottom: 1rem;
+}
+.disease-name {
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: 1A202C_1;
+  margin-bottom: 1rem;
+}
+/* ── Confidence Bar ───────────────────── */
+.confidence-section {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.9rem;
+  color: 4A5568_1;
+  margin-bottom: 0.4rem;
+}
+.confidence-bar-bg {
+  background: E2E8F0_1;
+  border-radius: 999px;
+  height: 10px;
+  width: 100%;
+  margin-bottom: 1.5rem;
+  overflow: hidden;
+}
+.confidence-bar-fill {
+  height: 100%;
+  border-radius: 999px;
+  transition: width 0.8s ease;
+}
+/* ── Advice Box ───────────────────────── */
+.advice-box {
+  border-radius: 12px;
+  padding: 1.25rem 1.5rem;
+}
+.advice-box h3 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+  color: 2D3748_1;
+}
+.advice-text {
+  font-size: 0.95rem;
+  line-height: 1.8;
+  color: 374151_1;
+  white-space: pre-line;
+}
+/* ── Reset Button ─────────────────────── */
+.btn-reset {
+  display: block;
+  width: 100%;
+  padding: 0.9rem;
+  background: black;
+  color: white;
+  font-size: 1rem;
+  font-weight: 700;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+  margin-top: 0.5rem;
+}
+.btn-reset:hover { background: 1B4332_1; }
+/* ── Footer ───────────────────────────── */
+footer {
+  text-align: center;
+  margin-top: 3rem;
+  color: 9CA3AF_1;
+  font-size: 0.85rem;
+}
